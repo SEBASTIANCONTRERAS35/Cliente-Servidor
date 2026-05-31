@@ -1,0 +1,10 @@
+# Binarios y objetos (no se versionan; el profesor pide NO enviar ejecutables)
+/servidor
+/cliente
+*.o
+
+# Configuracion local de herramientas
+.claude/
+
+# macOS
+.DS_Store
